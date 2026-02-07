@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Professionnel en 24h</title>
+    <style>
+        body{font-family:Arial;background:#f4f6f8;margin:0;padding:0}
+        .container{max-width:800px;margin:auto;padding:20px}
+        .card{background:white;padding:25px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.1)}
+        h1{color:#111}
+        .price{font-size:32px;font-weight:bold;color:#27ae60}
+        .btn{background:#27ae60;color:white;padding:15px 25px;border-radius:8px;text-decoration:none;font-weight:bold;display:inline-block}
+        ul{line-height:1.7}
+        input,textarea{width:100%;padding:10px;margin-top:10px;border-radius:6px;border:1px solid #ccc}
+        button{width:100%;margin-top:15px;padding:15px;background:#27ae60;border:none;color:white;font-size:16px;border-radius:8px}
+        .badge{background:#000;color:#fff;padding:5px 10px;border-radius:5px;font-size:12px}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <span class="badge">SERVICE IA</span>
+        <h1>CV Professionnel Optimisé ATS</h1>
+        <p>CV prêt à l'envoi, clair, professionnel et optimisé pour les recruteurs et logiciels de tri.</p>
+
+        <ul>
+            <li>✔ Livraison en 24h</li>
+            <li>✔ Optimisé logiciels ATS</li>
+            <li>✔ Format PDF + Word</li>
+            <li>✔ Compatible tous métiers</li>
+        </ul>
+
+        <p class="price">10 €</p>
+
+        <a class="btn" href="#form">Commander maintenant</a>
+    </div>
+
+    <br>
+
+    <div class="card" id="form">
+        <h2>Formulaire de création</h2>
+
+        <form action="https://formsubmit.co/TONEMAIL@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+
+            <input type="text" name="Nom" placeholder="Nom Prénom" required>
+            <input type="text" name="Métier" placeholder="Métier visé" required>
+            <textarea name="Expérience" placeholder="Expériences professionnelles" required></textarea>
+            <textarea name="Compétences" placeholder="Compétences principales" required></textarea>
+            <textarea name="Diplômes" placeholder="Diplômes" required></textarea>
+
+            <button type="submit">Envoyer mes informations</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
